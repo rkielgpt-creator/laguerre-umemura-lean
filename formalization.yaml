@@ -21,7 +21,7 @@ project:
   license: CC-BY-4.0
 classification:
   arxiv: [math.CA, math-ph]
-  msc2020: [33E17, 34M55, 12E10, 33C45]
+  msc2020: ["33E17", "34M55", "12E10", "33C45"]
 sources:
   - title: "Rectangular Laguerre Wronskians and Generalized Umemura Polynomials: Discriminants, Painlevé V Root Rays, and Nonzero-Root Simplicity"
     authors: ["Ryan Kielhorn"]
