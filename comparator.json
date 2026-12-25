@@ -1,0 +1,41 @@
+{
+  "challenge_module": "LaguerreChallenge",
+  "solution_module": "LaguerreSolution",
+  "theorem_names": [
+    "LaguerrePalomar.laguerreT_eq_rectangular",
+    "LaguerrePalomar.laguerreT_degree",
+    "LaguerrePalomar.laguerreT_leadingCoeff",
+    "LaguerrePalomar.laguerre_discriminant_formula_ge",
+    "LaguerrePalomar.laguerre_discriminant_formula_le",
+    "LaguerrePalomar.deformedWronskian_vertex_nonzero",
+    "LaguerrePalomar.deformedWronskian_left_zero",
+    "LaguerrePalomar.deformedWronskian_edge_support",
+    "LaguerrePalomar.secondRegime_vertex_nonzero",
+    "LaguerrePalomar.secondRegime_left_zero",
+    "LaguerrePalomar.secondRegime_edge_support",
+    "LaguerrePalomar.laguerreT_origin_multiplicity_all",
+    "LaguerrePalomar.firstRegime_real_ray_error",
+    "LaguerrePalomar.secondRegime_real_ray_error",
+    "LaguerrePalomar.firstRegime_all_branches",
+    "LaguerrePalomar.secondRegime_all_branches",
+    "LaguerrePalomar.firstRegime_complete_groups",
+    "LaguerrePalomar.secondRegime_complete_groups",
+    "LaguerrePalomar.laguerre_nonzero_roots_simple",
+    "LaguerrePalomar.same_parity_Hermite_ladder",
+    "LaguerrePalomar.rectangular_one_sided_Hermite_and_conjugate_sorted",
+    "LaguerrePalomar.umemura_degree",
+    "LaguerrePalomar.umemura_monic",
+    "LaguerrePalomar.umemura_reflect",
+    "LaguerrePalomar.umemuraMixedToda_diagonal",
+    "LaguerrePalomar.umemuraMixedToda_anti",
+    "LaguerrePalomar.umemura_sigma_diagonal",
+    "LaguerrePalomar.umemura_sigma_anti",
+    "LaguerrePalomar.umemura_nonzero_roots_simple",
+    "LaguerrePalomar.residue_rigidity"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

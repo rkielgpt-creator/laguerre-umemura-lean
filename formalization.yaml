@@ -1,0 +1,184 @@
+version: v0.4
+project:
+  name: "Rectangular Laguerre Wronskians and generalized Umemura polynomials"
+  description: >-
+    Formalization of Ryan Kielhorn's 13 August 2026 paper
+    (Zenodo DOI 10.5281/zenodo.21910480). For the literal rectangular
+    Laguerre Hankel determinant, both exact discriminant formulas are proved
+    with their stated signs, numerical prefactors, and exceptional factors.
+    The Newton boundary vertices and supporting edges are verified in both
+    regimes, with exact origin multiplicities, quantitative root-ray limits,
+    complete local clusters, and full root-branch families. Nonzero-root
+    simplicity for Laguerre Wronskians and both Hermite applications is
+    proved. The actual monic generalized Umemura determinant has its specified
+    degree, parameter symmetry, both mixed Toda identities, both Painleve V
+    rational sigma representations, and nonzero-root simplicity at every
+    complex parameter and size. The residue rigidity lemma uses formal Laurent
+    series. The Umemura sigma representations are rational-function identities.
+    All claims are comparisons of the actual definitions and statements.
+  authors: ["Ryan Kielhorn"]
+  responsible_maintainers: ["Ryan Kielhorn"]
+  license: CC-BY-4.0
+classification:
+  arxiv: [math.CA, math-ph]
+  msc2020: [33E17, 34M55, 12E10, 33C45]
+sources:
+  - title: "Rectangular Laguerre Wronskians and Generalized Umemura Polynomials: Discriminants, Painlevé V Root Rays, and Nonzero-Root Simplicity"
+    authors: ["Ryan Kielhorn"]
+    type: paper
+    relationship: formalizes
+    id: "https://doi.org/10.5281/zenodo.21910480"
+    note: "Version dated 13 August 2026. Theorem 1.1, Theorem 1.2, Corollaries 1.3 and 1.4, residue and Newton boundary lemmas, and Section 7."
+  - title: "A determinant formula for a class of rational solutions of Painlevé V equation"
+    authors: ["Tetsu Masuda", "Yasuhiro Ohta", "Kenji Kajiwara"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1017/S0027763000008321"
+    note: "Determinant construction and discrete and differential identities used in the generalized Umemura section. The needed identities are reconstructed and proved in Lean."
+  - title: "Rational solutions of the fifth Painlevé equation: generalised Laguerre polynomials"
+    authors: ["Peter A. Clarkson", "Clare Dunning"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1111/sapm.12649"
+  - title: "Discrete equations from Bäcklund transformations of the fifth Painlevé equation"
+    authors: ["Peter A. Clarkson", "Clare Dunning", "Ben Mitchell"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1007/s11040-026-09571-1"
+  - title: "Coefficients of Wronskian Hermite polynomials"
+    authors: ["Niels Bonneux", "Clare Dunning", "Marco Stevens"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1111/sapm.12290"
+  - title: "A proof of the Veselov conjecture for segments"
+    authors: ["Antonio J. Durán"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1090/proc/15267"
+  - title: "Zeros of Wronskians of Hermite polynomials and Young diagrams"
+    authors: ["Giovanni Felder", "Alexander D. Hemery", "Alexander P. Veselov"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/j.physd.2012.08.008"
+  - title: "Umemura polynomials for the Painlevé V equation"
+    authors: ["Masatoshi Noumi", "Yasuhiko Yamada"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/S0375-9601(98)00625-2"
+  - title: "Discriminants of some Painlevé polynomials"
+    authors: ["David P. Roberts"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1201/9780138747022-12"
+  - title: "Some properties of zeros of the Umemura polynomials of the fifth Painlevé equation"
+    authors: ["Tetsu Masuda"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1111/sapm.70109"
+status:
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Quot.sound, Classical.choice]
+  scope: "Thirty named statements specifying the original Hankel determinant, discriminant formulas, Newton boundary, ray limits, cluster exhaustion, nonzero simplicity, Hermite corollaries, Laurent residue rigidity, and the actual monic Umemura determinant degree, parity, mixed Toda, sigma representations and nonzero-root simplicity."
+  main_results:
+    - declaration: "LaguerrePalomar.laguerreT_eq_rectangular"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerreT_degree"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerreT_leadingCoeff"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerre_discriminant_formula_ge"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerre_discriminant_formula_le"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.deformedWronskian_vertex_nonzero"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.deformedWronskian_left_zero"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.deformedWronskian_edge_support"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_vertex_nonzero"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_left_zero"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_edge_support"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerreT_origin_multiplicity_all"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_real_ray_error"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_real_ray_error"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_all_branches"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_all_branches"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_complete_groups"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_complete_groups"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.laguerre_nonzero_roots_simple"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.same_parity_Hermite_ladder"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.rectangular_one_sided_Hermite_and_conjugate_sorted"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_degree"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_monic"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_reflect"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemuraMixedToda_diagonal"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemuraMixedToda_anti"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_sigma_diagonal"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_sigma_anti"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.umemura_nonzero_roots_simple"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.residue_rigidity"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+fidelity:
+  divergences: "The proof of the explicit discriminant reconstructs the needed local orders and prefactor directly. The Umemura nonzero-root simplicity theorem has a separate direct formal proof using mixed Toda and Hirota identities. The two sigma identities are proved as exact rational-function equalities, and the residue result is formal Laurent-series rigidity. Earlier literature assertions are cited as background; no unproved literature assertion is used as an additional axiom. The registry scope is the thirty compared declarations, not incidental exposition or a separate classification of all Painleve solutions."
+automation:
+  methods:
+    - method: agent
+      tool_setup: "The source manuscript discloses substantial generative-AI assistance in exploration, proof development, exact symbolic checking, review, drafting and typesetting."
+    - method: agent
+      tool_setup: "ChatGPT Dot developed the Lean proof, reconstructed cited identities, proved the exact local and global statements, and prepared a standalone Challenge and Solution for comparison."
+review:
+  status: agent-reviewed
+  notes: "The isolated build and all thirty exact statement and standard-axiom comparisons passed. The unchanged complete export was accepted by direct stock Lean, NanoDa and Con-Ron replays. The local sandbox could not start the bundled verification namespace. Official Palomar verification is separate. No human referee endorsement is claimed."

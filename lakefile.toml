@@ -1,0 +1,493 @@
+name = "LaguerrePalomar"
+version = "1.0.0"
+defaultTargets = ["LaguerreChallenge", "LaguerreSolution"]
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "69552756cd8a2d2d48763cf7279fd814d6a1224d"
+
+[[lean_lib]]
+name = "LaguerreActualGroups"
+
+[[lean_lib]]
+name = "LaguerreAllRootGroups"
+
+[[lean_lib]]
+name = "LaguerreAllSimplicity"
+
+[[lean_lib]]
+name = "LaguerreAnyComplement"
+
+[[lean_lib]]
+name = "LaguerreBetaConjugacy"
+
+[[lean_lib]]
+name = "LaguerreBinet"
+
+[[lean_lib]]
+name = "LaguerreBinomialProducts"
+
+[[lean_lib]]
+name = "LaguerreBranchGroups"
+
+[[lean_lib]]
+name = "LaguerreChallenge"
+
+[[lean_lib]]
+name = "LaguerreClusterArithmetic"
+
+[[lean_lib]]
+name = "LaguerreClusterComplete"
+
+[[lean_lib]]
+name = "LaguerreCoalescentPrefactor"
+
+[[lean_lib]]
+name = "LaguerreCommonBranches"
+
+[[lean_lib]]
+name = "LaguerreComplement"
+
+[[lean_lib]]
+name = "LaguerreContinuousCoeffs"
+
+[[lean_lib]]
+name = "LaguerreDeformation"
+
+[[lean_lib]]
+name = "LaguerreDifferentiableRays"
+
+[[lean_lib]]
+name = "LaguerreDiscriminantFormula"
+
+[[lean_lib]]
+name = "LaguerreDistanceExponent"
+
+[[lean_lib]]
+name = "LaguerreDistanceMagnitude"
+
+[[lean_lib]]
+name = "LaguerreEdgeInitial"
+
+[[lean_lib]]
+name = "LaguerreEulerShift"
+
+[[lean_lib]]
+name = "LaguerreEulerWronskian"
+
+[[lean_lib]]
+name = "LaguerreExceptionalSimplicity"
+
+[[lean_lib]]
+name = "LaguerreExplicitPrefactor"
+
+[[lean_lib]]
+name = "LaguerreExponent"
+
+[[lean_lib]]
+name = "LaguerreFactorialProducts"
+
+[[lean_lib]]
+name = "LaguerreFullCluster"
+
+[[lean_lib]]
+name = "LaguerreGenerating"
+
+[[lean_lib]]
+name = "LaguerreGroupParity"
+
+[[lean_lib]]
+name = "LaguerreGroupedProducts"
+
+[[lean_lib]]
+name = "LaguerreHermiteConjugate"
+
+[[lean_lib]]
+name = "LaguerreHermiteCorollary"
+
+[[lean_lib]]
+name = "LaguerreHermiteDuality"
+
+[[lean_lib]]
+name = "LaguerreHermiteOrigin"
+
+[[lean_lib]]
+name = "LaguerreHermiteParity"
+
+[[lean_lib]]
+name = "LaguerreHermitePrefactor"
+
+[[lean_lib]]
+name = "LaguerreHermiteScale"
+
+[[lean_lib]]
+name = "LaguerreHermiteSeries"
+
+[[lean_lib]]
+name = "LaguerreHermiteToeplitz"
+
+[[lean_lib]]
+name = "LaguerreIdentities"
+
+[[lean_lib]]
+name = "LaguerreJacobiBorder"
+
+[[lean_lib]]
+name = "LaguerreJacobiFront"
+
+[[lean_lib]]
+name = "LaguerreLocalDiscriminant"
+
+[[lean_lib]]
+name = "LaguerreLocalOrder"
+
+[[lean_lib]]
+name = "LaguerreMagnitudeExpansion"
+
+[[lean_lib]]
+name = "LaguerreMagnitudeGroup"
+
+[[lean_lib]]
+name = "LaguerreMasuda417"
+
+[[lean_lib]]
+name = "LaguerreMasudaAugment"
+
+[[lean_lib]]
+name = "LaguerreMasudaB7"
+
+[[lean_lib]]
+name = "LaguerreMasudaBoundary"
+
+[[lean_lib]]
+name = "LaguerreMasudaBoundary416"
+
+[[lean_lib]]
+name = "LaguerreMasudaBoundaryDiscrete"
+
+[[lean_lib]]
+name = "LaguerreMasudaBridge"
+
+[[lean_lib]]
+name = "LaguerreMasudaColumns"
+
+[[lean_lib]]
+name = "LaguerreMasudaContinuity"
+
+[[lean_lib]]
+name = "LaguerreMasudaDifferential"
+
+[[lean_lib]]
+name = "LaguerreMasudaForward"
+
+[[lean_lib]]
+name = "LaguerreMasudaForwardAugment"
+
+[[lean_lib]]
+name = "LaguerreMasudaMinor"
+
+[[lean_lib]]
+name = "LaguerreMasudaMinorTwo"
+
+[[lean_lib]]
+name = "LaguerreMasudaMixedToda"
+
+[[lean_lib]]
+name = "LaguerreMasudaOrbit"
+
+[[lean_lib]]
+name = "LaguerreMasudaPVAntiCross"
+
+[[lean_lib]]
+name = "LaguerreMasudaPVAntiLog"
+
+[[lean_lib]]
+name = "LaguerreMasudaPVCross"
+
+[[lean_lib]]
+name = "LaguerreMasudaPVLog"
+
+[[lean_lib]]
+name = "LaguerreMasudaParameter"
+
+[[lean_lib]]
+name = "LaguerreMasudaScale"
+
+[[lean_lib]]
+name = "LaguerreMasudaSymmetry"
+
+[[lean_lib]]
+name = "LaguerreMasudaTodaAnti"
+
+[[lean_lib]]
+name = "LaguerreMasudaTodaBoundaryFull"
+
+[[lean_lib]]
+name = "LaguerreMasudaTodaRecurrence"
+
+[[lean_lib]]
+name = "LaguerreMinorOrder"
+
+[[lean_lib]]
+name = "LaguerreMinorSign"
+
+[[lean_lib]]
+name = "LaguerreMixedHermite"
+
+[[lean_lib]]
+name = "LaguerreMixedLeading"
+
+[[lean_lib]]
+name = "LaguerreMixedMonomial"
+
+[[lean_lib]]
+name = "LaguerreMixedOperator"
+
+[[lean_lib]]
+name = "LaguerreNewtonEdges"
+
+[[lean_lib]]
+name = "LaguerreNewtonMin"
+
+[[lean_lib]]
+name = "LaguerreNonzeroBranches"
+
+[[lean_lib]]
+name = "LaguerreNormalization"
+
+[[lean_lib]]
+name = "LaguerreNumeratorExponent"
+
+[[lean_lib]]
+name = "LaguerreOddHermiteBasis"
+
+[[lean_lib]]
+name = "LaguerreOddPrefix"
+
+[[lean_lib]]
+name = "LaguerreOddTransform"
+
+[[lean_lib]]
+name = "LaguerreOrderSum"
+
+[[lean_lib]]
+name = "LaguerrePVHamiltonian"
+
+[[lean_lib]]
+name = "LaguerrePVInfinityAlgebra"
+
+[[lean_lib]]
+name = "LaguerrePVSigmaMatch"
+
+[[lean_lib]]
+name = "LaguerrePVZeroLog"
+
+[[lean_lib]]
+name = "LaguerreParityArithmetic"
+
+[[lean_lib]]
+name = "LaguerrePartialResultant"
+
+[[lean_lib]]
+name = "LaguerrePascalSign"
+
+[[lean_lib]]
+name = "LaguerrePolynomial"
+
+[[lean_lib]]
+name = "LaguerrePowerExpansion"
+
+[[lean_lib]]
+name = "LaguerrePrefactorArithmetic"
+
+[[lean_lib]]
+name = "LaguerrePrefixIndicators"
+
+[[lean_lib]]
+name = "LaguerrePublishedCompact"
+
+[[lean_lib]]
+name = "LaguerrePublishedFactors"
+
+[[lean_lib]]
+name = "LaguerrePublishedPowers"
+
+[[lean_lib]]
+name = "LaguerreRatioClosed"
+
+[[lean_lib]]
+name = "LaguerreRationalDerivative"
+
+[[lean_lib]]
+name = "LaguerreRationalInfinity"
+
+[[lean_lib]]
+name = "LaguerreRayError"
+
+[[lean_lib]]
+name = "LaguerreRealRays"
+
+[[lean_lib]]
+name = "LaguerreRectangularAbacus"
+
+[[lean_lib]]
+name = "LaguerreRecurrence"
+
+[[lean_lib]]
+name = "LaguerreResidualVanish"
+
+[[lean_lib]]
+name = "LaguerreResultantBi"
+
+[[lean_lib]]
+name = "LaguerreResultantDegree"
+
+[[lean_lib]]
+name = "LaguerreResultantNonzero"
+
+[[lean_lib]]
+name = "LaguerreResultantScale"
+
+[[lean_lib]]
+name = "LaguerreRootBranches"
+
+[[lean_lib]]
+name = "LaguerreRootFactor"
+
+[[lean_lib]]
+name = "LaguerreRootRays"
+
+[[lean_lib]]
+name = "LaguerreRootSimplicity"
+
+[[lean_lib]]
+name = "LaguerreSaturation"
+
+[[lean_lib]]
+name = "LaguerreSecondRegime"
+
+[[lean_lib]]
+name = "LaguerreSecondSigns"
+
+[[lean_lib]]
+name = "LaguerreShiftMatrix"
+
+[[lean_lib]]
+name = "LaguerreShortMagnitude"
+
+[[lean_lib]]
+name = "LaguerreSignArithmetic"
+
+[[lean_lib]]
+name = "LaguerreSignedProduct"
+
+[[lean_lib]]
+name = "LaguerreSignedRays"
+
+[[lean_lib]]
+name = "LaguerreSolution"
+
+[[lean_lib]]
+name = "LaguerreSpecialization"
+
+[[lean_lib]]
+name = "LaguerreSymmetry"
+
+[[lean_lib]]
+name = "LaguerreToeplitz"
+
+[[lean_lib]]
+name = "LaguerreTotalSign"
+
+[[lean_lib]]
+name = "LaguerreUmemuraContiguity"
+
+[[lean_lib]]
+name = "LaguerreUmemuraDefinition"
+
+[[lean_lib]]
+name = "LaguerreUmemuraDegree"
+
+[[lean_lib]]
+name = "LaguerreUmemuraDetReflect"
+
+[[lean_lib]]
+name = "LaguerreUmemuraHirota"
+
+[[lean_lib]]
+name = "LaguerreUmemuraJet"
+
+[[lean_lib]]
+name = "LaguerreUmemuraMonic"
+
+[[lean_lib]]
+name = "LaguerreUmemuraPVAlgebra"
+
+[[lean_lib]]
+name = "LaguerreUmemuraReflection"
+
+[[lean_lib]]
+name = "LaguerreUmemuraRootSimple"
+
+[[lean_lib]]
+name = "LaguerreUmemuraSeries"
+
+[[lean_lib]]
+name = "LaguerreUmemuraSigma"
+
+[[lean_lib]]
+name = "LaguerreUmemuraTodaAlgebra"
+
+[[lean_lib]]
+name = "LaguerreUmemuraUniversal"
+
+[[lean_lib]]
+name = "LaguerreVandermondeAppend"
+
+[[lean_lib]]
+name = "LaguerreVertex"
+
+[[lean_lib]]
+name = "LaguerreVertexFactorial"
+
+[[lean_lib]]
+name = "LaguerreVertexNonzero"
+
+[[lean_lib]]
+name = "LaguerreVertexSigns"
+
+[[lean_lib]]
+name = "LaguerreWronskianChain"
+
+[[lean_lib]]
+name = "LaguerreWronskianGauge"
+
+[[lean_lib]]
+name = "LaguerreWronskianJacobi"
+
+[[lean_lib]]
+name = "LaguerreWronskianMultiply"
+
+[[lean_lib]]
+name = "LaguerreWronskianScaling"
+
+[[lean_lib]]
+name = "LaurentInfinity"
+
+[[lean_lib]]
+name = "PainlevePolynomial"
+
+[[lean_lib]]
+name = "PainleveResidue"
+
+[[lean_lib]]
+name = "PascalMinor"
+
+[[lean_lib]]
+name = "RectangularBinet"
+
+[[lean_lib]]
+name = "WronskianLeading"
+
+[[lean_lib]]
+name = "LaguerreSpecification"

@@ -1,0 +1,4 @@
+.lake/
+local-export-audit/
+*.olean
+*.ilean
