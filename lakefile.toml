@@ -491,3 +491,6 @@ name = "WronskianLeading"
 
 [[lean_lib]]
 name = "LaguerreSpecification"
+
+[[lean_lib]]
+name = "LaguerreDirectionalJoin"

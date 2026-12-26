@@ -1,6 +1,8 @@
 module
 
 public import LaguerreSpecification
+public import LaguerreSpecialization
+public import LaguerreDirectionalJoin
 public import LaguerreNormalization
 public import LaguerrePublishedFactors
 public import LaguerreVertexNonzero
@@ -229,6 +231,132 @@ theorem residue_rigidity {f : LS} {z0 ν1 ν2 ν3 c : ℂ} {r : ℤ}
     (hz : z0≠0) (hc : c≠0) (hr : r<0) (hl : Lead f r c)
     (heq : SigmaEq f z0 ν1 ν2 ν3) : r = -1 ∧ c=z0 := by
   exact PainleveV.residue_rigidity hz hc hr hl heq
+
+/-- The bivariate polynomial whose coefficients occur in equation (1.8)
+specializes to the original Hankel determinant at the stated parameter. -/
+theorem deformedWronskian_specializes_to_T (m n j : ℕ) (δ : ℂ) :
+    (deformedWronskian m n j).map (Polynomial.evalRingHom δ) =
+      laguerreT m n (δ-j-n) := by
+  exact LaguerreDiscriminant.deformedWronskian_specialize_T m n j δ
+
+/-- The exact amplitude in published equation (1.9), together with the actual ray error. -/
+theorem firstRegime_exact_amplitude_real_ray {m n j r:ℕ} (hj:j≤m+1) (hr:0<r) (hrn:r≤n) (hrj:r≤j) :
+    ∃ ρ:ℝ, 0<ρ ∧
+      -((((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))) = (-1:ℂ)^(n+r)*(ρ:ℂ)^(edgeWidth j n r) ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖^(1/(edgeWidth j n r:ℝ)) ∧
+      ∀ σ w:ℂ, σ≠0→w^(edgeWidth j n r)=σ*(-1:ℂ)^(n+r) →
+      ∃ z:ℝ→ℂ,
+        (∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ),(laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z ε)=0) ∧
+        (fun ε:ℝ=>z ε-(ρ:ℂ)*((ε^(1/(edgeWidth j n r:ℝ))):ℝ)*w)=O[𝓝[>] (0:ℝ)]
+          (fun ε:ℝ=>((ε^(2/(edgeWidth j n r:ℝ)):ℝ):ℂ)) := by
+  obtain ⟨ρ,hρ,heq,hbranch⟩ :=
+    LaguerreDiscriminant.firstRegime_normalized_rays_differentiable hj hr hrn hrj
+  have hh : 0<edgeWidth j n r := LaguerreDiscriminant.edgeWidth_pos hrj hrn
+  have heq' : -((((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))) = (-1:ℂ)^(n+r)*(ρ:ℂ)^(edgeWidth j n r) := by
+    rw [← neg_div]
+    exact heq
+  have hnorm : ‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖=ρ^(edgeWidth j n r) := by
+    have hh' := congrArg norm heq'
+    simpa [norm_neg,norm_mul,norm_pow,Complex.norm_of_nonneg hρ.le, abs_of_pos hρ] using hh'
+  have hρexact : ρ=‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖^(1/(edgeWidth j n r:ℝ)) := by
+    rw [hnorm,one_div,Real.pow_rpow_inv_natCast hρ.le hh.ne']
+  refine ⟨ρ,hρ,heq',hρexact,?_⟩
+  intro σ w hσ hw
+  obtain ⟨v,hv,hd,he⟩ := hbranch σ w hσ hw
+  exact LaguerreDiscriminant.ray_error_to_real hh ρ σ w v he
+    (LaguerreDiscriminant.differentiable_ray_error v w ρ hv hd)
+
+/-- The same exact amplitude and one uniform error bound for every finite ray-label family. -/
+theorem firstRegime_exact_amplitude_uniform {ι:Type*} [Fintype ι] {m n j r:ℕ} (hj:j≤m+1) (hr:0<r) (hrn:r≤n) (hrj:r≤j)
+    (σ:ℂ) (hσ:σ≠0) (w:ι→ℂ) (hw:∀ i,w i^(edgeWidth j n r)=σ*(-1:ℂ)^(n+r)) :
+    ∃ ρ C:ℝ, 0<ρ ∧ 0<C ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖^(1/(edgeWidth j n r:ℝ)) ∧
+      ∃ z:ι→ℝ→ℂ, ∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ), ∀ i,
+        (laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z i ε)=0 ∧
+        ‖z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth j n r:ℝ))):ℝ)*w i‖
+          ≤ C*ε^(2/(edgeWidth j n r:ℝ)) := by
+  obtain ⟨ρ,hρ,_,hρexact,hbranch⟩ := firstRegime_exact_amplitude_real_ray hj hr hrn hrj
+  choose z hz herr using fun i=>hbranch σ (w i) hσ (hw i)
+  obtain ⟨C,hC,huniform⟩ := LaguerreDiscriminant.finite_real_ray_uniform
+    (fun _ : ι=>edgeWidth j n r)
+    (fun i ε=>z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth j n r:ℝ))):ℝ)*w i) herr
+  refine ⟨ρ,C,hρ,hC,hρexact,z,?_⟩
+  filter_upwards [Filter.eventually_all.mpr hz,huniform] with ε h1 h2
+  exact fun i=>⟨h1 i,h2 i⟩
+
+/-- The exact amplitude in published equation (1.9), together with the actual ray error. -/
+theorem secondRegime_exact_amplitude_real_ray {m n j r:ℕ} (hn:0<n) (hj1:m+1<j) (hj2:j≤m+n+1)
+    (hr:0<r) (hrn:r≤m+1) (hrj:r≤m+n+1-j) :
+    ∃ ρ:ℝ, 0<ρ ∧
+      -((((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))) = (-1:ℂ)^(n+(j-m+r-1))*(ρ:ℂ)^(edgeWidth (m+n+1-j) (m+1) r) ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) ∧
+      ∀ σ w:ℂ, σ≠0→w^(edgeWidth (m+n+1-j) (m+1) r)=σ*(-1:ℂ)^(n+(j-m+r-1)) →
+      ∃ z:ℝ→ℂ,
+        (∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ),(laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z ε)=0) ∧
+        (fun ε:ℝ=>z ε-(ρ:ℂ)*((ε^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ))):ℝ)*w)=O[𝓝[>] (0:ℝ)]
+          (fun ε:ℝ=>((ε^(2/(edgeWidth (m+n+1-j) (m+1) r:ℝ)):ℝ):ℂ)) := by
+  obtain ⟨ρ,hρ,heq,hbranch⟩ :=
+    LaguerreDiscriminant.secondRegime_normalized_rays_differentiable hn hj1 hj2 hr hrn hrj
+  have hh : 0<edgeWidth (m+n+1-j) (m+1) r := LaguerreDiscriminant.edgeWidth_pos hrj hrn
+  have heq' : -((((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))) = (-1:ℂ)^(n+(j-m+r-1))*(ρ:ℂ)^(edgeWidth (m+n+1-j) (m+1) r) := by
+    rw [← neg_div]
+    exact heq
+  have hnorm : ‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖=ρ^(edgeWidth (m+n+1-j) (m+1) r) := by
+    have hh' := congrArg norm heq'
+    simpa [norm_neg,norm_mul,norm_pow,Complex.norm_of_nonneg hρ.le, abs_of_pos hρ] using hh'
+  have hρexact : ρ=‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) := by
+    rw [hnorm,one_div,Real.pow_rpow_inv_natCast hρ.le hh.ne']
+  refine ⟨ρ,hρ,heq',hρexact,?_⟩
+  intro σ w hσ hw
+  obtain ⟨v,hv,hd,he⟩ := hbranch σ w hσ hw
+  exact LaguerreDiscriminant.ray_error_to_real hh ρ σ w v he
+    (LaguerreDiscriminant.differentiable_ray_error v w ρ hv hd)
+
+/-- The same exact amplitude and one uniform error bound for every finite ray-label family. -/
+theorem secondRegime_exact_amplitude_uniform {ι:Type*} [Fintype ι] {m n j r:ℕ} (hn:0<n) (hj1:m+1<j) (hj2:j≤m+n+1)
+    (hr:0<r) (hrn:r≤m+1) (hrj:r≤m+n+1-j)
+    (σ:ℂ) (hσ:σ≠0) (w:ι→ℂ) (hw:∀ i,w i^(edgeWidth (m+n+1-j) (m+1) r)=σ*(-1:ℂ)^(n+(j-m+r-1))) :
+    ∃ ρ C:ℝ, 0<ρ ∧ 0<C ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) ∧
+      ∃ z:ι→ℝ→ℂ, ∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ), ∀ i,
+        (laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z i ε)=0 ∧
+        ‖z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ))):ℝ)*w i‖
+          ≤ C*ε^(2/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) := by
+  obtain ⟨ρ,hρ,_,hρexact,hbranch⟩ := secondRegime_exact_amplitude_real_ray hn hj1 hj2 hr hrn hrj
+  choose z hz herr using fun i=>hbranch σ (w i) hσ (hw i)
+  obtain ⟨C,hC,huniform⟩ := LaguerreDiscriminant.finite_real_ray_uniform
+    (fun _ : ι=>edgeWidth (m+n+1-j) (m+1) r)
+    (fun i ε=>z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ))):ℝ)*w i) herr
+  refine ⟨ρ,C,hρ,hC,hρexact,z,?_⟩
+  filter_upwards [Filter.eventually_all.mpr hz,huniform] with ε h1 h2
+  exact fun i=>⟨h1 i,h2 i⟩
+
+
+
+
+theorem firstRegime_joint_directional_root_rays {m n j:ℕ}
+    (hn:0<n)(hj:j≤m+1)(σ:ℂ)(hσ:σ≠0):
+    actualDirectionalJoin m n j j n (fun k=>n+k.val+1) σ:=by
+  exact LaguerreDiscriminant.firstRegime_joint_directional_root_rays hn hj σ hσ
+
+theorem secondRegime_joint_directional_root_rays {m n j:ℕ}
+    (hn:0<n)(hj1:m+1<j)(hj2:j≤m+n+1)(σ:ℂ)(hσ:σ≠0):
+    actualDirectionalJoin m n j (m+n+1-j) (m+1)
+      (fun k=>n+(j-m+(k.val+1)-1)) σ:=by
+  exact LaguerreDiscriminant.secondRegime_joint_directional_root_rays hn hj1 hj2 σ hσ
+
 
 end
 end LaguerrePalomar

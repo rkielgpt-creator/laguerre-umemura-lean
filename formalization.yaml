@@ -2,7 +2,7 @@ version: v0.4
 project:
   name: "Rectangular Laguerre Wronskians and generalized Umemura polynomials"
   description: >-
-    This formalization of Ryan Kielhorn's 13 August 2026 paper
+    This formalization of Ryan Kielhorn's 12 August 2026 manuscript, deposited 13 August 2026
     (Zenodo DOI 10.5281/zenodo.21910480) proves both exact discriminant
     formulas of the rectangular Laguerre Hankel determinant T_(m,n)(z;mu),
     including their signs, numerical prefactors and exceptional factors.
@@ -16,7 +16,15 @@ project:
     roots of T at mu = sigma*epsilon-j-n have the expansion
     rho_r*epsilon^(1/h_r)*w + O(epsilon^(2/h_r)), with rho_r > 0
     and w^h_r = sigma*(-1)^(n+r) in the first regime or
-    sigma*(-1)^(n+j-m+r-1) in the second. In the branch statements,
+    sigma*(-1)^(n+j-m+r-1) in the second. The bivariate Wronskian giving C_(j,r) in equation (1.8)
+    specializes exactly to the literal Hankel determinant. The
+    positive amplitude is precisely |C_(j,r)/C_(j,r-1)|^(1/h_r),
+    and a common positive error constant and neighborhood work for
+    every finite family of ray labels. A joint directional statement
+    also makes all labels, uniform error, positive separating radius,
+    convergence, exact total degree count, repetition-free root multiset,
+    distinctness and all-root exhaustion share the same
+    witnesses. In the branch statements,
     a common positive integer L divisible by every edge width makes
     the substitution mu = t^L-j-n. For sufficiently small nonzero
     complex t the origin branches t^(L/h_r)*v(t), with continuous
@@ -69,7 +77,7 @@ sources:
     type: paper
     relationship: formalizes
     id: "https://doi.org/10.5281/zenodo.21910480"
-    note: "Version dated 13 August 2026. Theorem 1.1, Theorem 1.2, Corollaries 1.3 and 1.4, residue and Newton boundary lemmas, and Section 7."
+    note: "Manuscript dated 12 August 2026, deposited 13 August 2026. Theorem 1.1, Theorem 1.2, Corollaries 1.3 and 1.4, residue and Newton boundary lemmas, and Section 7."
   - title: "A determinant formula for a class of rational solutions of Painlevé V equation"
     authors: ["Tetsu Masuda", "Yasuhiro Ohta", "Kenji Kajiwara"]
     type: paper
@@ -116,11 +124,27 @@ sources:
     type: paper
     relationship: background
     id: "https://doi.org/10.1111/sapm.70109"
+  - title: "ODE/IM correspondence at the free-fermion point. Laguerre Wronskians, shifted symmetric functions, and quantum KdV"
+    authors: ["Davide Masoero", "Giulio Ruzza"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/2605.24563v2"
+    note: "The published manuscript identifies these earlier one-sided monomial-reduction results; origin factorization alone is not a novelty claim."
+  - title: "The irreducibility of some Wronskian Hermite polynomials"
+    authors: ["Codruț Grosu", "Corina Grosu"]
+    type: paper
+    relationship: background
+    id: "https://doi.org/10.1016/j.indag.2020.12.004"
+  - title: "Zeros of the generalized Wronskian-Hermite polynomials"
+    authors: ["Chengfa Wu", "Guangxiong Zhang"]
+    type: paper
+    relationship: background
+    id: "https://arxiv.org/abs/2607.29027v1"
 status:
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: [propext, Quot.sound, Classical.choice]
-  scope: "Thirty named statements specifying the original Hankel determinant, discriminant formulas, Newton boundary, ray limits, cluster exhaustion, nonzero simplicity, Hermite corollaries, Laurent residue rigidity, and the actual monic Umemura determinant degree, parity, mixed Toda, sigma representations and nonzero-root simplicity."
+  scope: "Thirty-seven named statements specifying the original Hankel determinant, discriminant formulas, Newton boundary, ray limits, cluster exhaustion, nonzero simplicity, Hermite corollaries, Laurent residue rigidity, and the actual monic Umemura determinant degree, parity, mixed Toda, sigma representations and nonzero-root simplicity."
   main_results:
     - declaration: "LaguerrePalomar.laguerreT_eq_rectangular"
       file: "LaguerreSolution.lean"
@@ -212,8 +236,29 @@ status:
     - declaration: "LaguerrePalomar.residue_rigidity"
       file: "LaguerreSolution.lean"
       comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.deformedWronskian_specializes_to_T"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_exact_amplitude_real_ray"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_exact_amplitude_uniform"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_exact_amplitude_real_ray"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_exact_amplitude_uniform"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.firstRegime_joint_directional_root_rays"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
+    - declaration: "LaguerrePalomar.secondRegime_joint_directional_root_rays"
+      file: "LaguerreSolution.lean"
+      comparator_config: "comparator.json"
 fidelity:
-  divergences: "The proof of the explicit discriminant reconstructs the needed local orders and prefactor directly. The Umemura nonzero-root simplicity theorem has a separate direct formal proof using mixed Toda and Hirota identities. The two sigma identities are proved as exact rational-function equalities, and the residue result is formal Laurent-series rigidity. Earlier literature assertions are cited as background; no unproved literature assertion is used as an additional axiom. The registry scope is the thirty compared declarations, not incidental exposition or a separate classification of all Painleve solutions."
+  divergences: "The proof of the explicit discriminant reconstructs the needed local orders and prefactor directly. The Umemura nonzero-root simplicity theorem has a separate direct formal proof using mixed Toda and Hirota identities. The two sigma identities are proved as exact rational-function equalities, and the residue result is formal Laurent-series rigidity. Earlier literature assertions are cited as background; no unproved literature assertion is used as an additional axiom. The registry scope is the thirty-seven compared declarations, not incidental exposition or a separate classification of all Painleve solutions."
 automation:
   methods:
     - method: agent
@@ -222,4 +267,4 @@ automation:
       tool_setup: "ChatGPT Dot developed the Lean proof, reconstructed cited identities, proved the exact local and global statements, and prepared a standalone Challenge and Solution for comparison."
 review:
   status: agent-reviewed
-  notes: "The isolated build and all thirty exact statement and standard-axiom comparisons passed. The unchanged complete export was accepted by direct stock Lean, NanoDa and Con-Ron replays. The local sandbox could not start the bundled verification namespace. Official Palomar verification is separate. No human referee endorsement is claimed."
+  notes: "The integrated 37-target revision passed local kernel checks on all 162 Solution modules, standalone Challenge elaboration, a 37-target standard-only axiom audit, and a separate definitional comparison of all 49 aligned definitions and 37 theorem types. Ordinary official Palomar preflight remains pending for the revision. No human referee endorsement or revised registry acceptance is claimed."

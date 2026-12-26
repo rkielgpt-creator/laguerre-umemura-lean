@@ -31,7 +31,14 @@
     "LaguerrePalomar.umemura_sigma_diagonal",
     "LaguerrePalomar.umemura_sigma_anti",
     "LaguerrePalomar.umemura_nonzero_roots_simple",
-    "LaguerrePalomar.residue_rigidity"
+    "LaguerrePalomar.residue_rigidity",
+    "LaguerrePalomar.deformedWronskian_specializes_to_T",
+    "LaguerrePalomar.firstRegime_exact_amplitude_real_ray",
+    "LaguerrePalomar.firstRegime_exact_amplitude_uniform",
+    "LaguerrePalomar.secondRegime_exact_amplitude_real_ray",
+    "LaguerrePalomar.secondRegime_exact_amplitude_uniform",
+    "LaguerrePalomar.firstRegime_joint_directional_root_rays",
+    "LaguerrePalomar.secondRegime_joint_directional_root_rays"
   ],
   "permitted_axioms": [
     "propext",

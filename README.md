@@ -1,10 +1,10 @@
 # Rectangular Laguerre Wronskians and generalized Umemura polynomials
 
-Lean 4 formalization of Ryan Kielhorn's manuscript, *Rectangular Laguerre Wronskians and Generalized Umemura Polynomials: Discriminants, Painlevé V Root Rays, and Nonzero-Root Simplicity*, dated 13 August 2026, [Zenodo DOI 10.5281/zenodo.21910480](https://doi.org/10.5281/zenodo.21910480).
+Lean 4 formalization of Ryan Kielhorn's manuscript, *Rectangular Laguerre Wronskians and Generalized Umemura Polynomials: Discriminants, Painlevé V Root Rays, and Nonzero-Root Simplicity*, manuscript dated 12 August 2026, deposited 13 August 2026, [Zenodo DOI 10.5281/zenodo.21910480](https://doi.org/10.5281/zenodo.21910480).
 
 ## Mathematical scope
 
-The thirty declarations listed in `comparator.json` cover:
+The thirty-seven declarations listed in `comparator.json` cover:
 
 - Both exact discriminant formulas in Theorem 1.1, including their signs, numerical prefactors, and exceptional-parameter factors. The original Hankel determinant normalization, polynomial degree, and leading coefficient are also compared.
 - Both Newton-boundary regimes, their weight-support characterizations, exact origin multiplicities, quantitative root-ray expansions, and complete local and full root-branch families (Theorem 1.2, Lemma 3.1, and Corollary 3.3).
@@ -14,7 +14,7 @@ The thirty declarations listed in `comparator.json` cover:
 
 ### Precise statement scope
 
-For m >= 0, n > 0 and the exceptional parameter mu = -j-n, 0 <= j <= m+n+1, the multiplicity of zero is min(j*n, (m+1)*(m+n+1-j)). The two Newton-boundary regimes are j <= m+1 and m+1 < j <= m+n+1. Put (J,N) = (j,n) in the first regime and (m+n+1-j,m+1) in the second. Their edge widths are h_r = J+N+1-2r, 1 <= r <= min(J,N). Along each fixed nonzero complex direction sigma, as real epsilon tends to zero from above, roots of T at mu = sigma*epsilon-j-n have the expansion rho_r*epsilon^(1/h_r)*w + O(epsilon^(2/h_r)), with rho_r > 0 and w^h_r = sigma*(-1)^(n+r) in the first regime or sigma*(-1)^(n+j-m+r-1) in the second. In the branch statements, a common positive integer L divisible by every edge width makes the substitution mu = t^L-j-n. For sufficiently small nonzero complex t the origin branches t^(L/h_r)*v(t), with continuous v at zero and nonzero limiting coefficient, are distinct and exhaust exactly the roots in a fixed disk about zero. The full branch theorem adds differentiable branches through all original nonzero roots and exhausts every root, without repetitions. Every nonzero root of T for every complex mu is simple.
+For m >= 0, n > 0 and the exceptional parameter mu = -j-n, 0 <= j <= m+n+1, the multiplicity of zero is min(j*n, (m+1)*(m+n+1-j)). The two Newton-boundary regimes are j <= m+1 and m+1 < j <= m+n+1. Put (J,N) = (j,n) in the first regime and (m+n+1-j,m+1) in the second. Their edge widths are h_r = J+N+1-2r, 1 <= r <= min(J,N). Along each fixed nonzero complex direction sigma, as real epsilon tends to zero from above, roots of T at mu = sigma*epsilon-j-n have the expansion rho_r*epsilon^(1/h_r)*w + O(epsilon^(2/h_r)), with rho_r > 0 and w^h_r = sigma*(-1)^(n+r) in the first regime or sigma*(-1)^(n+j-m+r-1) in the second. The coefficient C_(j,r) of equation (1.8) is obtained from the bivariate Wronskian, whose specialization is proved equal to the literal Hankel determinant. The amplitude is exactly rho_r = |C_(j,r)/C_(j,r-1)|^(1/h_r), as in equation (1.9), not merely an existential positive number. A single positive error constant and common neighborhood work over the entire actual directional origin-root family. The joint formal statement identifies precisely every h-th-root label, exact amplitude, separation from the nonzero remainder, convergence, exact degree-sized family, repetition-free root multiset, injectivity, and complete exhaustion for the same branch witnesses. In the branch statements, a common positive integer L divisible by every edge width makes the substitution mu = t^L-j-n. For sufficiently small nonzero complex t the origin branches t^(L/h_r)*v(t), with continuous v at zero and nonzero limiting coefficient, are distinct and exhaust exactly the roots in a fixed disk about zero. The full branch theorem adds differentiable branches through all original nonzero roots and exhausts every root, without repetitions. Every nonzero root of T for every complex mu is simple.
 
 For probabilists' Hermite polynomials the Wronskian of the consecutive same-parity degree ladder N,N+2,...,N+2(r-1), r > 0, has origin multiplicity r(r-1)/2 for even N and r(r+1)/2 for odd N, and simple nonzero roots.
 
@@ -30,7 +30,7 @@ The formal proof of the discriminant formula reconstructs the relevant local ord
 
 ## Reproduction
 
-The project is pinned to Lean 4.36.0-rc2 and the Mathlib revision in `lakefile.toml` and `lake-manifest.json`. The Challenge contains the mathematical definitions and statements and uses only canonical Mathlib imports. The Solution proves the same thirty statements using the formal proof modules in this repository. Deliberate placeholder proofs exist only in the Challenge, as required by Comparator.
+The project is pinned to Lean 4.36.0-rc2 and the Mathlib revision in `lakefile.toml` and `lake-manifest.json`. The Challenge contains the mathematical definitions and statements and uses only canonical Mathlib imports. The Solution proves the same thirty-seven statements using the formal proof modules in this repository. Deliberate placeholder proofs exist only in the Challenge, as required by Comparator.
 
 ```sh
 lake build LaguerreChallenge LaguerreSolution
@@ -45,3 +45,5 @@ The formalization is based on the published paper above, with the paper's notati
 Generative AI was used substantially in the formalization, including proof development, adversarial checking, and Lean implementation. Lean's kernel checks are independent of the language models' assertions. No human peer review or registry acceptance is implied by local verification.
 
 License: CC BY 4.0. See `LICENSE`.
+
+The manuscript credits Masoero and Ruzza for prior monomial-reduction results, and Grosu and Grosu, Durán, and Wu and Zhang for Hermite results. The Umemura simplicity theorem makes no priority claim in view of Masuda’s 2025 work. The formalization does not assert general Hermite-Wronskian simplicity or global root-block geometry.

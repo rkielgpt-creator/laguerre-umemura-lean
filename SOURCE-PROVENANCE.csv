@@ -7,7 +7,7 @@ LaguerreBetaConjugacy.lean,53ff49b6676d033a76ba192f88e5939a52a500db70dd82e9e76c7
 LaguerreBinet.lean,39bb12a330f54825a5e4aff1b85ec7b40281e9997323ccfcdbf41fb62dc4114a,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreBinomialProducts.lean,c7e31474b285fb2375c9b0eb63241e15419ac0e8ae32cc0386c373d54da9862b,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreBranchGroups.lean,ba9a1c0ebf1dcfcb1babcdb40454b62897a9c495e81df7c63ee51b1d7bd582aa,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
-LaguerreChallenge.lean,e4e7c83f0454f20c4bcd758ef3e185f90b853fb6cccfd0883235ae3c73c9a658,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
+LaguerreChallenge.lean,10754c6604df166cfdef1e7cbb44691344438c67c88000f16d906e49e12e7a84,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
 LaguerreClusterArithmetic.lean,4017c0294659aec9390d58063e42d43a7eb580c8f889c84efb835ae94cd1d5d0,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreClusterComplete.lean,467f0dfe73b4ae03184cfceb46ee86f172c3bca9b30605118f349b9b109758ac,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreCoalescentPrefactor.lean,a7d2998d6b3480dee973edf01247ca00099f889b742f5cfd1f1dc179d5693390,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
@@ -125,9 +125,9 @@ LaguerreShortMagnitude.lean,5e454d695c6b7fb5c2af41627fd6bda813f25a487a5e2bae2edd
 LaguerreSignArithmetic.lean,19add929a48058438328ed6b5083cbd9b99a5fa9126ba5e9cdd7a5a0241338d8,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreSignedProduct.lean,5beac6cb4750682b1f72762f92d3aef65628c9e225173f6ddc8eec70de03e2af,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreSignedRays.lean,ffa6afc0515363cf02e0eabd3fd434475a8ea641529147c7fb47b640e4784d17,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
-LaguerreSolution.lean,f8421739003fdd55a68deb543b7dbdc23f77cd201721c522eb4783040e025e82,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
+LaguerreSolution.lean,4d800ca12870fb343202dd307fd027579a4a60f49b61dae484cc326c20e32995,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
 LaguerreSpecialization.lean,40f380f0ac7052d9882c1bf4a4c6ae278699e2c99be921a560dc1f169f1dc791,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
-LaguerreSpecification.lean,c67e926ed1c647b1d3d673dc8a6207b318cdf451650544694c16d7068df1c279,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
+LaguerreSpecification.lean,12f7978dab97d5f0a8ae5285ba552bf526fa8411376e16f60759ac5b0ecdf052,Exact registry interface for published mathematical statements,10.5281/zenodo.21910480
 LaguerreSymmetry.lean,0835fb43d227c1dfbd825ff02863984dd7245d0b509bda74c54ed0152b19bad7,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreToeplitz.lean,1150495551eb4584d9b295d02fb5c776784e773985b6c1c22e0e98141bf96243,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 LaguerreTotalSign.lean,b545f934cbb87c51e55d027cd07620c9893b7df0d91c278a5d6800ed28babb0e,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
@@ -161,3 +161,4 @@ PainleveResidue.lean,07b80bd28202f96915e9c135dc15d0fbc5c357de9036f31f6772fd0677c
 PascalMinor.lean,bb6e905bdd295ef7db893a4f8c7b0ab7c41d9945c63f3eac853c70140e61f56a,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 RectangularBinet.lean,5d2266f739b3759df53dc720ebd95f7097a7917463d02b77cb2a139052d35cb5,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
 WronskianLeading.lean,7f7eefaac3250790a3b77457a6bf2c01873ba7836fec8ef20b2fb22cc8c6368f,Independent Lean proof of mathematical results stated or cited in the paper,10.5281/zenodo.21910480
+LaguerreDirectionalJoin.lean,f2573590a5c63bb43bae0c69a052f6414ced447fa706d94c4cad60377d276e89,"Joint published root-ray and complete exhaustion proof, based on previously verified branch/count machinery",10.5281/zenodo.21910480

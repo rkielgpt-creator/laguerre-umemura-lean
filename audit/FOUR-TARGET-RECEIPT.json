@@ -1,0 +1,368 @@
+{
+  "status": "FOUR_TARGET_EXACT_KERNEL_AND_STANDARD_AXIOMS_PASS; full package preflight pending",
+  "dependencies": 43,
+  "new_targets": 4,
+  "all34_source_statement_text_matches": true,
+  "modules": [
+    {
+      "module": "LaguerreSpecification",
+      "source_sha256": "c67e926ed1c647b1d3d673dc8a6207b318cdf451650544694c16d7068df1c279",
+      "original_source_sha256": "c67e926ed1c647b1d3d673dc8a6207b318cdf451650544694c16d7068df1c279",
+      "log_sha256": "3b8ef35fe37e97c49c44e569909c351811203fa87ac6e7ea6f6ffd2ea688b6b2",
+      "olean_sha256": "eb51800f875facb22b313c3f67094e1b3b940924764a3baca475ce9d73057338",
+      "olean_bytes": 168728
+    },
+    {
+      "module": "PainleveResidue",
+      "source_sha256": "07b80bd28202f96915e9c135dc15d0fbc5c357de9036f31f6772fd0677c2044d",
+      "original_source_sha256": "07b80bd28202f96915e9c135dc15d0fbc5c357de9036f31f6772fd0677c2044d",
+      "log_sha256": "9bcb10fc1935bd701a96b110449340dd6e54b2f3c817a2ee07ada3ca1e1b8f5a",
+      "olean_sha256": "9711089fff1d3f9ff4f356413d20a47d366f90a0dfeb83a584393341c7467512",
+      "olean_bytes": 71352
+    },
+    {
+      "module": "PainlevePolynomial",
+      "source_sha256": "cad4979406b3d4002ab74de601e842e3f6863a23c6cf9dd052d350d490846ec4",
+      "original_source_sha256": "cad4979406b3d4002ab74de601e842e3f6863a23c6cf9dd052d350d490846ec4",
+      "log_sha256": "e1fa3f2b78a31d537c55f8719fb82446168175693f8216afd0f97c44055dde05",
+      "olean_sha256": "25887c0c1d308681590ecfa59ddcef72bda9078f4f36773f0490dba107bc1277",
+      "olean_bytes": 22600
+    },
+    {
+      "module": "LaguerreExponent",
+      "source_sha256": "5ab9a656887896d591be1650eab1ccfa092668b211896a9d4096b89ea8855f87",
+      "original_source_sha256": "5ab9a656887896d591be1650eab1ccfa092668b211896a9d4096b89ea8855f87",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "e3f2f3049da3649a147e2c9e10ebca37a6c4cdc32a0075883556e6351b59a193",
+      "olean_bytes": 25128
+    },
+    {
+      "module": "LaguerreNewtonMin",
+      "source_sha256": "583076b09bd9cffaebb00a7b474a7a925b0fc8cdf1b9186fe80d69ffbc6c7d37",
+      "original_source_sha256": "583076b09bd9cffaebb00a7b474a7a925b0fc8cdf1b9186fe80d69ffbc6c7d37",
+      "log_sha256": "8332d3ea3f721c230083973d4deea3df557f9c89e218972ee41e4029a1e51e21",
+      "olean_sha256": "cc6a10c3f426ce648c840bef17e42df7594f88ded0f8a975839bb9bcf246bf89",
+      "olean_bytes": 24112
+    },
+    {
+      "module": "LaguerreRootFactor",
+      "source_sha256": "9ea40ebb3a59ee91ced6fe8875c65450e51bbfd61be075a382ccd6139917fda4",
+      "original_source_sha256": "9ea40ebb3a59ee91ced6fe8875c65450e51bbfd61be075a382ccd6139917fda4",
+      "log_sha256": "4ade63615e61cf1a23b2dd6536ca152d2b658dc5f33d20d21b87b2a17cdf6798",
+      "olean_sha256": "8ec8826a97d85c6ca358a1619a1d1577244b52c904c87e958657d5f3d672c24a",
+      "olean_bytes": 14856
+    },
+    {
+      "module": "LaguerrePolynomial",
+      "source_sha256": "72b964b9898cb42bbfe7f7a927a8600f587b7a3c647a20a49b70e26e67d17713",
+      "original_source_sha256": "72b964b9898cb42bbfe7f7a927a8600f587b7a3c647a20a49b70e26e67d17713",
+      "log_sha256": "4048fbd914cd4e81eecd840c63177e9d8fcbdb9fae73a45652e6c53f50568dee",
+      "olean_sha256": "e6d315c61982e93033629b91eafe25485f96a4be88bc616a3174c0b8d6cd0a23",
+      "olean_bytes": 27024
+    },
+    {
+      "module": "LaurentInfinity",
+      "source_sha256": "28296e955a64568def2a2fd0ac493f86d90d414044126da7f784397592fad9b6",
+      "original_source_sha256": "28296e955a64568def2a2fd0ac493f86d90d414044126da7f784397592fad9b6",
+      "log_sha256": "9d99a370158c138b87f0ba2fddbabcd420708a9bdfb8287119e6e9e55f197a2c",
+      "olean_sha256": "16f83127c7d3b624d974566a58bdb663962c46e0b1a359c257ec15b750764804",
+      "olean_bytes": 20256
+    },
+    {
+      "module": "WronskianLeading",
+      "source_sha256": "7f7eefaac3250790a3b77457a6bf2c01873ba7836fec8ef20b2fb22cc8c6368f",
+      "original_source_sha256": "7f7eefaac3250790a3b77457a6bf2c01873ba7836fec8ef20b2fb22cc8c6368f",
+      "log_sha256": "88c278938decb33761e6ad3f42236d77bd94d5211c9c3fdc4b76f3abc423980d",
+      "olean_sha256": "0ff6d3468cf8aaa5acdd8c109725e9da341ca5100fff2321164d8617d30cb0d0",
+      "olean_bytes": 77776
+    },
+    {
+      "module": "LaguerreIdentities",
+      "source_sha256": "a5f191886421de49fbcbca4b7757cea06f5d45aea77905a2bcd415175abc23cf",
+      "original_source_sha256": "a5f191886421de49fbcbca4b7757cea06f5d45aea77905a2bcd415175abc23cf",
+      "log_sha256": "756742ebdcd8feee1919f5d97368d1954c8f4dcd7043869db20da6f48ced33bf",
+      "olean_sha256": "d65884facf6bc659dc1065de26bb3745d76ee52d63b8c5e115a03795dc4936f4",
+      "olean_bytes": 24816
+    },
+    {
+      "module": "LaguerreShiftMatrix",
+      "source_sha256": "e2ff766b7bfe71117b03617a60c082cd63e6b5b6314a7d610c45dbf6f7a81e51",
+      "original_source_sha256": "e2ff766b7bfe71117b03617a60c082cd63e6b5b6314a7d610c45dbf6f7a81e51",
+      "log_sha256": "c6c0836f23164b904f1986d3a087c561ee6d59563c43b6f4dd40a925dce3c2a0",
+      "olean_sha256": "35d6c6c5338fd54e4a68605b9765539d9387a1a81eb93cb77fa956ebba7fa1c0",
+      "olean_bytes": 27672
+    },
+    {
+      "module": "LaguerreNormalization",
+      "source_sha256": "bf27fce705fb49a1d765cadaf655b3f74a1b5f296542557a91ffee77f65cea3f",
+      "original_source_sha256": "bf27fce705fb49a1d765cadaf655b3f74a1b5f296542557a91ffee77f65cea3f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "5b0578b08fcc06d6404e0675d5e7790449a77ce1bb8b5a4af7b87d542c902a4b",
+      "olean_bytes": 21544
+    },
+    {
+      "module": "PascalMinor",
+      "source_sha256": "bb6e905bdd295ef7db893a4f8c7b0ab7c41d9945c63f3eac853c70140e61f56a",
+      "original_source_sha256": "bb6e905bdd295ef7db893a4f8c7b0ab7c41d9945c63f3eac853c70140e61f56a",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "1197bfc2114a15499ef5d5c0a098c5983b8fddbe26cd22ccb411d9a873908bc7",
+      "olean_bytes": 21920
+    },
+    {
+      "module": "LaguerreDeformation",
+      "source_sha256": "26bcf14aedecddff8020c23db51ad6499cf9fc605fa02e19c5fcc7841d3d090a",
+      "original_source_sha256": "26bcf14aedecddff8020c23db51ad6499cf9fc605fa02e19c5fcc7841d3d090a",
+      "log_sha256": "021176d73424f448b12353041c5b3fed25f5ad7e7c8f1e987d0d0c2c6be9084d",
+      "olean_sha256": "2dac65fbf4dbc18cde0407505aeb36735d63f7fe4e8db598ef2911d4c6c93134",
+      "olean_bytes": 23776
+    },
+    {
+      "module": "LaguerreMinorOrder",
+      "source_sha256": "b0dc8931764a41d13c0ad58972d116864f2d5f96f57b72aa62891e04026f1073",
+      "original_source_sha256": "b0dc8931764a41d13c0ad58972d116864f2d5f96f57b72aa62891e04026f1073",
+      "log_sha256": "dcc967486bce07589f347290f5d1243e4264c66514dee81fc60f83825491ea63",
+      "olean_sha256": "87272308cb3087d494129c357c159e1408120fb8056658968b05616acaef9f77",
+      "olean_bytes": 34192
+    },
+    {
+      "module": "RectangularBinet",
+      "source_sha256": "5d2266f739b3759df53dc720ebd95f7097a7917463d02b77cb2a139052d35cb5",
+      "original_source_sha256": "5d2266f739b3759df53dc720ebd95f7097a7917463d02b77cb2a139052d35cb5",
+      "log_sha256": "51df34e64d2eec3d88a56f9f01f8292d92dfa54c28283614db485a54116a02f6",
+      "olean_sha256": "2677b1f4328bff8a383e5c92f6d554fb2017d1cf3c7fe0d759370c0773326b2b",
+      "olean_bytes": 37520
+    },
+    {
+      "module": "LaguerreBinet",
+      "source_sha256": "39bb12a330f54825a5e4aff1b85ec7b40281e9997323ccfcdbf41fb62dc4114a",
+      "original_source_sha256": "39bb12a330f54825a5e4aff1b85ec7b40281e9997323ccfcdbf41fb62dc4114a",
+      "log_sha256": "c0704320c3a204990d1f72b641a076510468519663ee0ac2fc4ab9182b0a4dff",
+      "olean_sha256": "4bf36adef5dc0038cb45949cbd1377d23f579164677233907d60db991c5c1ea7",
+      "olean_bytes": 37608
+    },
+    {
+      "module": "LaguerreVertex",
+      "source_sha256": "bb6b997beb150124dc68fbd7e6496b6eb8e209b7fda7970d0c126e6ec2bed95d",
+      "original_source_sha256": "bb6b997beb150124dc68fbd7e6496b6eb8e209b7fda7970d0c126e6ec2bed95d",
+      "log_sha256": "6c0a892bdbd3c301235c0a02daeab3d3f56de81e47ce5af1dab1c65c6f3a7147",
+      "olean_sha256": "55453f00bf24a052a9173eb9e845acffb37036c0f918c2cf9f78b89b270cdf2e",
+      "olean_bytes": 38776
+    },
+    {
+      "module": "LaguerreVertexNonzero",
+      "source_sha256": "e2f793774ec519bef9eb24f08401c87e4adfde38b1a36d97857c28d606f73784",
+      "original_source_sha256": "e2f793774ec519bef9eb24f08401c87e4adfde38b1a36d97857c28d606f73784",
+      "log_sha256": "aa5e7b52aebf95b748a61f022b371514d05506a1046ab585c2f25276e1a5ef75",
+      "olean_sha256": "17bd671464eb149432de6fd91b752691f5e9a6114a25933f6e8eb5776bc56300",
+      "olean_bytes": 43568
+    },
+    {
+      "module": "LaguerreSpecialization",
+      "source_sha256": "40f380f0ac7052d9882c1bf4a4c6ae278699e2c99be921a560dc1f169f1dc791",
+      "original_source_sha256": "40f380f0ac7052d9882c1bf4a4c6ae278699e2c99be921a560dc1f169f1dc791",
+      "log_sha256": "331bc5d4b7c488e4e95c3ac308f7b50d98a34002bec53970c3e18c53f7671fda",
+      "olean_sha256": "86fc89611412fd1a58fff42f7bc42a524c4b3776edc8e074beed8feb26049948",
+      "olean_bytes": 13336
+    },
+    {
+      "module": "LaguerreNewtonEdges",
+      "source_sha256": "2cf84027d437590d0ce90d1a567ccd6b2cdc889d0abf50162d609dd3248b556c",
+      "original_source_sha256": "2cf84027d437590d0ce90d1a567ccd6b2cdc889d0abf50162d609dd3248b556c",
+      "log_sha256": "af19d3826bb747176d0016634f487cd139d2a44c3d4c3078cc474a3938a4e1be",
+      "olean_sha256": "1370de8eaade05de561d6f237871281e0623df71b8f32f33474e6871651a49d5",
+      "olean_bytes": 26944
+    },
+    {
+      "module": "LaguerreHermiteScale",
+      "source_sha256": "15d509f879ac9833b541948d0351f9543d31906239ff911d3bfe4e6e0e317b46",
+      "original_source_sha256": "15d509f879ac9833b541948d0351f9543d31906239ff911d3bfe4e6e0e317b46",
+      "log_sha256": "0066ac33868bc594ab9fb96b44e9fc7d86204262649e3c065f144e8837a0e5e0",
+      "olean_sha256": "373bd2935b26c1cd5121a553e46496797abbef38ebe6bf0078d89671698a9577",
+      "olean_bytes": 41888
+    },
+    {
+      "module": "LaguerreRecurrence",
+      "source_sha256": "6f59e06b53d3d4cb23c6ce90a9e56213d0f41f92419553d31cc4b8519520debb",
+      "original_source_sha256": "6f59e06b53d3d4cb23c6ce90a9e56213d0f41f92419553d31cc4b8519520debb",
+      "log_sha256": "94151da70d554f28adc4b724c95fcd2aefbdfd2af0e62f3a51f89caacffae393",
+      "olean_sha256": "e38d99a8c0d25c4797ab364636cf56fd3f250c02faa1ce5fd0c282a45c7686f0",
+      "olean_bytes": 31144
+    },
+    {
+      "module": "LaguerreGenerating",
+      "source_sha256": "0174c36ff908efdcf8cefa62af463db3d723fb5eb142f8a0a399815f6c669fdd",
+      "original_source_sha256": "0174c36ff908efdcf8cefa62af463db3d723fb5eb142f8a0a399815f6c669fdd",
+      "log_sha256": "7794d1d0441f034f48be48f03a1ba8130887ae126d870aa3348343a7db1ada15",
+      "olean_sha256": "cb892c7a1c6e886e65355c25be6e5ea9e5c10a9113dc33b69c661829656ba75c",
+      "olean_bytes": 25128
+    },
+    {
+      "module": "LaguerreToeplitz",
+      "source_sha256": "1150495551eb4584d9b295d02fb5c776784e773985b6c1c22e0e98141bf96243",
+      "original_source_sha256": "1150495551eb4584d9b295d02fb5c776784e773985b6c1c22e0e98141bf96243",
+      "log_sha256": "fbfb05ec970c1ba7fbf86ce87ec480dbe8b93f591147f2e909b5def803009ef5",
+      "olean_sha256": "57ce5ded631eb7c56f20df1003a79a36d458c34d6606c8d5a093b9e23442eaee",
+      "olean_bytes": 28920
+    },
+    {
+      "module": "LaguerreComplement",
+      "source_sha256": "0a358889d4943a669e8bb50bc2fb648dd6a25377ebd31e5378d2676a7beeef7f",
+      "original_source_sha256": "0a358889d4943a669e8bb50bc2fb648dd6a25377ebd31e5378d2676a7beeef7f",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "cf4e3cb9b88696c8f5c20067dcc39508909051d86fe234ba3a17f06099a3fc61",
+      "olean_bytes": 35072
+    },
+    {
+      "module": "LaguerreSymmetry",
+      "source_sha256": "0835fb43d227c1dfbd825ff02863984dd7245d0b509bda74c54ed0152b19bad7",
+      "original_source_sha256": "0835fb43d227c1dfbd825ff02863984dd7245d0b509bda74c54ed0152b19bad7",
+      "log_sha256": "2ac569fd4ef20a5bb9605eb2d157fd272b5bca2994df9ec6c67c9890f28caac4",
+      "olean_sha256": "8bd8936d787dd3d878d590ea5055add98960de71c6378da69db5898c892edc2e",
+      "olean_bytes": 34096
+    },
+    {
+      "module": "LaguerreSecondRegime",
+      "source_sha256": "4367bc171e72ea9a9335a5ec6e9898fb36e29adc2c8cfc25654a3778a7ee972b",
+      "original_source_sha256": "4367bc171e72ea9a9335a5ec6e9898fb36e29adc2c8cfc25654a3778a7ee972b",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "64dcef502866b7fc15c24a5bae2cf66b855531b71be606235d8520a1bcd11551",
+      "olean_bytes": 36912
+    },
+    {
+      "module": "LaguerreEdgeInitial",
+      "source_sha256": "adaaf54ded5bd94e046815ac3cb207f68acf9f42ae8c71d9387efdc1b3ee20c6",
+      "original_source_sha256": "adaaf54ded5bd94e046815ac3cb207f68acf9f42ae8c71d9387efdc1b3ee20c6",
+      "log_sha256": "e79c29e07a75b850b45253d13469766a260289d0c36b6be95d2678b272fff423",
+      "olean_sha256": "5fba37adaf313903b8ae1d41cc99df3daec1054814c059de4a7bb68a79037887",
+      "olean_bytes": 31576
+    },
+    {
+      "module": "LaguerreRootBranches",
+      "source_sha256": "cd5138298451471fc96582d7e023c4731099f58caa30bc713bf2bdfcdb8d585a",
+      "original_source_sha256": "cd5138298451471fc96582d7e023c4731099f58caa30bc713bf2bdfcdb8d585a",
+      "log_sha256": "bcb25d80dd3baf91da7005d8cabd10a44a910724e46fd4111fd8c92aa5f55c36",
+      "olean_sha256": "106ac6833025d8df311809cf0e499d9bd471a85effb2ba6fd577bfd8549b7077",
+      "olean_bytes": 35536
+    },
+    {
+      "module": "LaguerreRootRays",
+      "source_sha256": "2539f69b2c3cad0a046a766193404805849cf775b835e987e5a648fa1c2198e4",
+      "original_source_sha256": "2539f69b2c3cad0a046a766193404805849cf775b835e987e5a648fa1c2198e4",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "9fc3960d8115b304f414b3a0c6b366c1fdbc8240b40d7118a95bfdc07bbd8d06",
+      "olean_bytes": 36368
+    },
+    {
+      "module": "LaguerreBranchGroups",
+      "source_sha256": "ba9a1c0ebf1dcfcb1babcdb40454b62897a9c495e81df7c63ee51b1d7bd582aa",
+      "original_source_sha256": "ba9a1c0ebf1dcfcb1babcdb40454b62897a9c495e81df7c63ee51b1d7bd582aa",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "eac4f12b807cec35c43d0aacf43bed6a8a097eab3027e8eb9e4afd54392e186d",
+      "olean_bytes": 25264
+    },
+    {
+      "module": "LaguerreCommonBranches",
+      "source_sha256": "39fa6fc26ac20695d49fdbf9de4559c9e128a9fb2de2744150ed43a81592a683",
+      "original_source_sha256": "39fa6fc26ac20695d49fdbf9de4559c9e128a9fb2de2744150ed43a81592a683",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "f9d4bceabe1df6b99f2156527541d2ae5c0eb4ad2a00a921e5461f64cab115fe",
+      "olean_bytes": 23976
+    },
+    {
+      "module": "LaguerreAllRootGroups",
+      "source_sha256": "6367ad05436ecceafb821c11ccf77ed3565f051f780e04369922a548c193816b",
+      "original_source_sha256": "6367ad05436ecceafb821c11ccf77ed3565f051f780e04369922a548c193816b",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "1e7ee1702de120a8b57a547f1d01ab2c8b6bf751905c4871a4ca75d187abcae7",
+      "olean_bytes": 27448
+    },
+    {
+      "module": "LaguerreActualGroups",
+      "source_sha256": "ac61dc9eb9c968b420b5a155de030748917ac9eef49326de1bab25ee54f7a338",
+      "original_source_sha256": "ac61dc9eb9c968b420b5a155de030748917ac9eef49326de1bab25ee54f7a338",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "ebdf386a883b818e006e9e0967e5c76d4764a784e98bfa8f9124ec1015d124d1",
+      "olean_bytes": 35496
+    },
+    {
+      "module": "LaguerrePascalSign",
+      "source_sha256": "df33836a6bab31a689defa1b6b67666b96e7c94b9d6a4910de8b576622d7a338",
+      "original_source_sha256": "df33836a6bab31a689defa1b6b67666b96e7c94b9d6a4910de8b576622d7a338",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "05ca32e206263a2c155b6f28ad25a171fe37ff4f7f7bcdfa600d04824f0e680a",
+      "olean_bytes": 21472
+    },
+    {
+      "module": "LaguerreMinorSign",
+      "source_sha256": "5835085904352da24ffa23de9026e24b86ce8feadf827165db196f712b84fdc7",
+      "original_source_sha256": "5835085904352da24ffa23de9026e24b86ce8feadf827165db196f712b84fdc7",
+      "log_sha256": "5257f6b5b8d640d8df9751bae9fd8aea5116c9341285d0fed61cad1d0ef16c86",
+      "olean_sha256": "52add0cec3271b86267d52eefae079763b9f9bc0a2eed03c00804599c7b09d90",
+      "olean_bytes": 33288
+    },
+    {
+      "module": "LaguerreVertexSigns",
+      "source_sha256": "1c5f4c559992ee33568e0abea1998287c7f7d0eb8d1aa2a19af56d35bab02587",
+      "original_source_sha256": "1c5f4c559992ee33568e0abea1998287c7f7d0eb8d1aa2a19af56d35bab02587",
+      "log_sha256": "3aef68e9130170382581a7324cd07afedf6f6ea2c75e2ef64ab62572682bd208",
+      "olean_sha256": "9cf96b4397e81ccc80b3d307362a748320f1fc93486bb30a887bbf9c0daf57df",
+      "olean_bytes": 29992
+    },
+    {
+      "module": "LaguerreSecondSigns",
+      "source_sha256": "7047166814f765bf04a7c4ef472c31e97a1a1d81804ff24db0e4bc2451d5fd19",
+      "original_source_sha256": "7047166814f765bf04a7c4ef472c31e97a1a1d81804ff24db0e4bc2451d5fd19",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "a98369a6fabb04f07305e5d978c18d9af55759470c4f748bb81036877e4a9ece",
+      "olean_bytes": 21600
+    },
+    {
+      "module": "LaguerreSignedRays",
+      "source_sha256": "ffa6afc0515363cf02e0eabd3fd434475a8ea641529147c7fb47b640e4784d17",
+      "original_source_sha256": "ffa6afc0515363cf02e0eabd3fd434475a8ea641529147c7fb47b640e4784d17",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "1c83b1ecf5d03c189f00f43cb5f27528c97c7726a0f24065b433a001aec9d2f4",
+      "olean_bytes": 31248
+    },
+    {
+      "module": "LaguerreDifferentiableRays",
+      "source_sha256": "7402c87a1e052df5e5773fdaeda36400af75f9ba361e0298847c4b29f505b2d3",
+      "original_source_sha256": "93684959507439cc09b3cdddaa190e424fa24ff96b8d82bd0926c09fb1aaf26b",
+      "log_sha256": "f9942b5d1bdf5d9f0a0ed747467b532d60f39afa8c4535c0fc678eeb641c4d1f",
+      "olean_sha256": "86ec7ba5abf74634d3c41a4f6be1a15f3f13b00c6666fcce71a53f130e166cce",
+      "olean_bytes": 60120
+    },
+    {
+      "module": "LaguerreRayError",
+      "source_sha256": "a046cb46bed06839a4abb665778554caeac899f080b8b81abd3e36ef1c6493ce",
+      "original_source_sha256": "a046cb46bed06839a4abb665778554caeac899f080b8b81abd3e36ef1c6493ce",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "d318d6f5a80998e2bf0fe2b6e6ca2352285a842a7c9c62811b394555c128acd3",
+      "olean_bytes": 25632
+    },
+    {
+      "module": "LaguerreRealRays",
+      "source_sha256": "d3a34ca3fef0b4361a20f2f571a360f471d334ab08e36984a3e6e4a48b383fc3",
+      "original_source_sha256": "8085f6fa1152540eb2f5c613a4508ab459ee0d274c1835b6d68f119f94048618",
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "7bb433a8926c28a45648597bd74984a23c9120dab832b1ac00856ec1023f883d",
+      "olean_bytes": 35768
+    },
+    {
+      "module": "LaguerreTargeted",
+      "source_sha256": "09187241071457d1448a74b7d9f93b970f6939dbf0816c44a90614c587abffd4",
+      "original_source_sha256": null,
+      "log_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "olean_sha256": "7448c7aaf1f2e2eb127f227194e72424240a3b0354f033e2826916f127aa709e",
+      "olean_bytes": 41328
+    }
+  ],
+  "files": {
+    "LaguerreSolution.lean": "8a2f150c6ecc2855f7d3258a1b7ed6d0f94345b0bacf608c04d94205d30fe89c",
+    "LaguerreChallenge.lean": "7500d0436017e38e68c4ad71fc09f8e7b7653454518de46279f5eaef30f68137",
+    "import-only.patch": "e2a1684e381bc59a8cdeab11d1b264bfbfc623ee0ab9548fd5f5caab540039a0",
+    "LaguerreAxiomAudit.log": "7f9aa08190447455f915e9547518b4c6d9fd344680eda4b9f1b0516709cb4032",
+    "LaguerreTargeted.lean": "09187241071457d1448a74b7d9f93b970f6939dbf0816c44a90614c587abffd4",
+    "comparator.json": "c2eb651b7d1caa4b207da253fb4804551194492b148fd5e778fddc36de308c90"
+  }
+}

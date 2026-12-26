@@ -1,0 +1,49 @@
+{
+  "status": "local exact integrated Lean PASS; official standard Palomar preflight pending",
+  "lean_toolchain": "leanprover/lean4:v4.36.0-rc2",
+  "mathlib_manifest_sha256": "17a4e1c9bb5bb67570b9c00ec5fab1c134c0a8860edb31d1f14d77a223d2ca76",
+  "module_checks": {
+    "total": 162,
+    "fresh": 123,
+    "exact_reused": 39
+  },
+  "challenge": {
+    "standalone": true,
+    "exit_code": 0,
+    "expected_theorem_placeholders": 37,
+    "deprecated_import_warnings": 1
+  },
+  "solution": {
+    "exit_code": 0,
+    "axiom_count": 37,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "unexpected_axioms": []
+  },
+  "aligned": {
+    "definition_types_and_bodies": 49,
+    "theorem_types": 37,
+    "exit_code": 0,
+    "expected_challenge_placeholders": 37,
+    "deprecated_import_warnings": 1
+  },
+  "raw_log_sha256": {
+    "FinalAxiomAudit.log": "fefc88fb0b40fa1c5b32d3221257056b1176c58dec6675df8d11de136fb04d1b",
+    "FinalTypeComparator.log": "04f91bcd5e7e3d7433951c16ddd6b330d8b856b60300131432497434cf79ef95",
+    "FinalChallenge.log": "c6c0618dc143d0584beca8a5438d6b864d497370844107edbea8b536488f4c4f"
+  },
+  "exact_source_sha256": {
+    "LaguerreChallenge.lean": "10754c6604df166cfdef1e7cbb44691344438c67c88000f16d906e49e12e7a84",
+    "LaguerreSolution.lean": "4d800ca12870fb343202dd307fd027579a4a60f49b61dae484cc326c20e32995",
+    "LaguerreSpecification.lean": "12f7978dab97d5f0a8ae5285ba552bf526fa8411376e16f60759ac5b0ecdf052",
+    "LaguerreDirectionalJoin.lean": "f2573590a5c63bb43bae0c69a052f6414ced447fa706d94c4cad60377d276e89",
+    "comparator.json": "4daecac466534a566ce8eb554e20118deb563900c1f1570b4da2b991b9082406",
+    "lake-manifest.json": "17a4e1c9bb5bb67570b9c00ec5fab1c134c0a8860edb31d1f14d77a223d2ca76",
+    "lakefile.toml": "36e00bdce2c76a80e8138e93867b6c328db65a9df86baaf8af6a6f275144aa3d"
+  },
+  "official_preflight_performed": false,
+  "new_submission_performed": false
+}

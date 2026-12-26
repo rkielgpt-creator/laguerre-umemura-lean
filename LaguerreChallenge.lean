@@ -128,6 +128,38 @@ def completeOriginGroups (m n j J N:ℕ) : Prop :=
         (∀ x:ℂ, ‖x‖<r → (laguerreT m n (t^L-j-n)).eval x=0 →
           ∃ i : (Σ k,(S k:Type)), x=t^(L/edgeWidth J N (i.1.val+1))*v i t))
 
+/-- Theorem 1.2 in one joint assertion: every normalized h-th-root
+label, explicit radial constants, common uniform error, all actual
+roots distinct and exhausted, and the nonzero remainder. -/
+def actualDirectionalJoin (m n j J N:ℕ) (kSign:Fin (min J N)→ℕ) (σ:ℂ) : Prop :=
+  ∃ (S:Fin (min J N)→Finset ℂ) (ρ:Fin (min J N)→ℝ) (C r:ℝ)
+    (z:(Σ k,(S k:Type))→ℝ→ℂ)
+    (u:nonzeroRootFinset (laguerreT m n (-(j:ℂ)-n))→ℝ→ℂ),
+    0<C ∧ 0<r ∧
+    (∀ k:Fin (min J N),
+      (S k).card=edgeWidth J N (k.val+1) ∧
+      (∀ w:ℂ,w∈S k ↔ w^(edgeWidth J N (k.val+1))=σ*(-1:ℂ)^(kSign k)) ∧
+      0<ρ k ∧
+      -(edgeNextCoeff m n j J N k/edgePrevCoeff m n j J N k)=
+        (-1:ℂ)^(kSign k)*((ρ k:ℝ):ℂ)^(edgeWidth J N (k.val+1)) ∧
+      ρ k=‖edgeNextCoeff m n j J N k/edgePrevCoeff m n j J N k‖^
+        (1/(edgeWidth J N (k.val+1):ℝ))) ∧
+    Fintype.card (Σ k,(S k:Type))=J*N ∧
+    Fintype.card ((Σ k,(S k:Type)) ⊕ nonzeroRootFinset (laguerreT m n (-(j:ℂ)-n)))=n*(m+1) ∧
+    (∀ i,Tendsto (z i) (𝓝[>] (0:ℝ)) (𝓝 (0:ℂ))) ∧
+    (∀ a,Tendsto (u a) (𝓝[>] (0:ℝ)) (𝓝 (a:ℂ))) ∧
+    (∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ),
+      let F:=laguerreT m n (σ*(ε:ℂ)-j-n)
+      let w:(Σ k,(S k:Type)) ⊕ nonzeroRootFinset (laguerreT m n (-(j:ℂ)-n))→ℂ:=
+        Sum.elim (fun i=>z i ε) (fun a=>u a ε)
+      (∀ i,‖z i ε‖<r ∧
+        ‖z i ε-((ρ i.1:ℝ):ℂ)*((ε^(1/(edgeWidth J N (i.1.val+1):ℝ)):ℝ):ℂ)*i.2‖
+          ≤ C*ε^(2/(edgeWidth J N (i.1.val+1):ℝ))) ∧
+      (∀ a,r<‖u a ε‖) ∧
+      (∀ i,F.IsRoot (w i)) ∧ Function.Injective w ∧ F.roots.Nodup ∧
+      (∀ x:ℂ,F.IsRoot x→∃ i,x=w i) ∧
+      (∀ x:ℂ,‖x‖<r→F.IsRoot x→∃ i,x=z i ε))
+
 def probabilistsHermite : ℕ→ℂ[X]
   | 0 => 1
   | 1 => X
@@ -409,6 +441,81 @@ theorem residue_rigidity {f : LS} {z0 ν1 ν2 ν3 c : ℂ} {r : ℤ}
     (hz : z0≠0) (hc : c≠0) (hr : r<0) (hl : Lead f r c)
     (heq : SigmaEq f z0 ν1 ν2 ν3) : r = -1 ∧ c=z0 := by
   sorry
+
+/-- The bivariate polynomial whose coefficients occur in equation (1.8)
+specializes to the original Hankel determinant at the stated parameter. -/
+theorem deformedWronskian_specializes_to_T (m n j : ℕ) (δ : ℂ) :
+    (deformedWronskian m n j).map (Polynomial.evalRingHom δ) =
+      laguerreT m n (δ-j-n) := by
+  sorry
+
+/-- The exact amplitude in published equation (1.9), together with the actual ray error. -/
+theorem firstRegime_exact_amplitude_real_ray {m n j r:ℕ} (hj:j≤m+1) (hr:0<r) (hrn:r≤n) (hrj:r≤j) :
+    ∃ ρ:ℝ, 0<ρ ∧
+      -((((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))) = (-1:ℂ)^(n+r)*(ρ:ℂ)^(edgeWidth j n r) ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖^(1/(edgeWidth j n r:ℝ)) ∧
+      ∀ σ w:ℂ, σ≠0→w^(edgeWidth j n r)=σ*(-1:ℂ)^(n+r) →
+      ∃ z:ℝ→ℂ,
+        (∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ),(laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z ε)=0) ∧
+        (fun ε:ℝ=>z ε-(ρ:ℂ)*((ε^(1/(edgeWidth j n r:ℝ))):ℝ)*w)=O[𝓝[>] (0:ℝ)]
+          (fun ε:ℝ=>((ε^(2/(edgeWidth j n r:ℝ)):ℝ):ℂ)) := by
+  sorry
+
+/-- The same exact amplitude and one uniform error bound for every finite ray-label family. -/
+theorem firstRegime_exact_amplitude_uniform {ι:Type*} [Fintype ι] {m n j r:ℕ} (hj:j≤m+1) (hr:0<r) (hrn:r≤n) (hrj:r≤j)
+    (σ:ℂ) (hσ:σ≠0) (w:ι→ℂ) (hw:∀ i,w i^(edgeWidth j n r)=σ*(-1:ℂ)^(n+r)) :
+    ∃ ρ C:ℝ, 0<ρ ∧ 0<C ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent j n r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent j n (r-1))).coeff (r-1))‖^(1/(edgeWidth j n r:ℝ)) ∧
+      ∃ z:ι→ℝ→ℂ, ∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ), ∀ i,
+        (laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z i ε)=0 ∧
+        ‖z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth j n r:ℝ))):ℝ)*w i‖
+          ≤ C*ε^(2/(edgeWidth j n r:ℝ)) := by
+  sorry
+
+/-- The exact amplitude in published equation (1.9), together with the actual ray error. -/
+theorem secondRegime_exact_amplitude_real_ray {m n j r:ℕ} (hn:0<n) (hj1:m+1<j) (hj2:j≤m+n+1)
+    (hr:0<r) (hrn:r≤m+1) (hrj:r≤m+n+1-j) :
+    ∃ ρ:ℝ, 0<ρ ∧
+      -((((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))) = (-1:ℂ)^(n+(j-m+r-1))*(ρ:ℂ)^(edgeWidth (m+n+1-j) (m+1) r) ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) ∧
+      ∀ σ w:ℂ, σ≠0→w^(edgeWidth (m+n+1-j) (m+1) r)=σ*(-1:ℂ)^(n+(j-m+r-1)) →
+      ∃ z:ℝ→ℂ,
+        (∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ),(laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z ε)=0) ∧
+        (fun ε:ℝ=>z ε-(ρ:ℂ)*((ε^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ))):ℝ)*w)=O[𝓝[>] (0:ℝ)]
+          (fun ε:ℝ=>((ε^(2/(edgeWidth (m+n+1-j) (m+1) r:ℝ)):ℝ):ℂ)) := by
+  sorry
+
+/-- The same exact amplitude and one uniform error bound for every finite ray-label family. -/
+theorem secondRegime_exact_amplitude_uniform {ι:Type*} [Fintype ι] {m n j r:ℕ} (hn:0<n) (hj1:m+1<j) (hj2:j≤m+n+1)
+    (hr:0<r) (hrn:r≤m+1) (hrj:r≤m+n+1-j)
+    (σ:ℂ) (hσ:σ≠0) (w:ι→ℂ) (hw:∀ i,w i^(edgeWidth (m+n+1-j) (m+1) r)=σ*(-1:ℂ)^(n+(j-m+r-1))) :
+    ∃ ρ C:ℝ, 0<ρ ∧ 0<C ∧
+      ρ=‖(((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) r)).coeff r) /
+      (((deformedWronskian m n j).coeff (vertexExponent (m+n+1-j) (m+1) (r-1))).coeff (r-1))‖^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) ∧
+      ∃ z:ι→ℝ→ℂ, ∀ᶠ (ε:ℝ) in 𝓝[>] (0:ℝ), ∀ i,
+        (laguerreT m n (σ*(ε:ℂ)-j-n)).eval (z i ε)=0 ∧
+        ‖z i ε-(ρ:ℂ)*((ε^(1/(edgeWidth (m+n+1-j) (m+1) r:ℝ))):ℝ)*w i‖
+          ≤ C*ε^(2/(edgeWidth (m+n+1-j) (m+1) r:ℝ)) := by
+  sorry
+
+
+
+theorem firstRegime_joint_directional_root_rays {m n j:ℕ}
+    (hn:0<n)(hj:j≤m+1)(σ:ℂ)(hσ:σ≠0):
+    actualDirectionalJoin m n j j n (fun k=>n+k.val+1) σ:=by
+  sorry
+
+theorem secondRegime_joint_directional_root_rays {m n j:ℕ}
+    (hn:0<n)(hj1:m+1<j)(hj2:j≤m+n+1)(σ:ℂ)(hσ:σ≠0):
+    actualDirectionalJoin m n j (m+n+1-j) (m+1)
+      (fun k=>n+(j-m+(k.val+1)-1)) σ:=by
+  sorry
+
 
 end
 end LaguerrePalomar

@@ -1,0 +1,4 @@
+'LaguerrePalomar.firstRegime_exact_amplitude_real_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerrePalomar.firstRegime_exact_amplitude_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerrePalomar.secondRegime_exact_amplitude_real_ray' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LaguerrePalomar.secondRegime_exact_amplitude_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]

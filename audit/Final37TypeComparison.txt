@@ -1,0 +1,86 @@
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.genBinom
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.laguerre
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rectangularWronskian
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.wronskianMatrix
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.laguerreT
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.exponent
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.publishedF
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.radix
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.BiPoly
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.deformationCoefficient
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.deformedLaguerre
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.deformedWronskian
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.vertexExponent
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.edgeWeight
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.edgeWidth
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.edgePrevCoeff
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.edgeNextCoeff
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.nonzeroRootFinset
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.actualAllBranches
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.completeOriginGroups
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.actualDirectionalJoin
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.probabilistsHermite
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rectBetaSequence
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.directBetaDegrees
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.dualBetaDegrees
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.hermiteDegreeWronskian
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.expDerivative
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.umemuraColumn
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.umemuraRate
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.umemuraMatrix
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.umemuraNormalization
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.umemura
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.todaBilinear
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.RF
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rp
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rc
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rt
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rd
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.ld
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.rfSigmaEq
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.sigmaBase
+VERIFIED ALIGNED DEFINITION: LaguerrePaperSpec.sigmaLog
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.LS
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.C
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.t
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.z
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.deriv
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.Lead
+VERIFIED ALIGNED DEFINITION: PainlevePaperSpec.SigmaEq
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerreT_eq_rectangular
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerreT_degree
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerreT_leadingCoeff
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerre_discriminant_formula_ge
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerre_discriminant_formula_le
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.deformedWronskian_vertex_nonzero
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.deformedWronskian_left_zero
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.deformedWronskian_edge_support
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_vertex_nonzero
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_left_zero
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_edge_support
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerreT_origin_multiplicity_all
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_real_ray_error
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_real_ray_error
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_all_branches
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_all_branches
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_complete_groups
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_complete_groups
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.laguerre_nonzero_roots_simple
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.same_parity_Hermite_ladder
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.rectangular_one_sided_Hermite_and_conjugate_sorted
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_degree
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_monic
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_reflect
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemuraMixedToda_diagonal
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemuraMixedToda_anti
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_sigma_diagonal
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_sigma_anti
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.umemura_nonzero_roots_simple
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.residue_rigidity
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.deformedWronskian_specializes_to_T
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_exact_amplitude_real_ray
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_exact_amplitude_uniform
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_exact_amplitude_real_ray
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_exact_amplitude_uniform
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.firstRegime_joint_directional_root_rays
+ALIGNED DEFINITIONAL TYPE MATCH: LaguerrePalomar.secondRegime_joint_directional_root_rays
